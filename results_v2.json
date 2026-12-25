@@ -1,0 +1,42 @@
+{
+  "bm25-whole": {
+    "recall@1": 0.01,
+    "recall@3": 0.01,
+    "mrr": 0.039
+  },
+  "bm25-char": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "mrr": 1.0
+  },
+  "bm25-bigram": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "mrr": 1.0
+  },
+  "bm25-jieba": {
+    "recall@1": 0.93,
+    "recall@3": 0.93,
+    "mrr": 0.932
+  },
+  "vector-bge-small-zh": {
+    "recall@1": 0.96,
+    "recall@3": 1.0,
+    "mrr": 0.973
+  },
+  "rrf-char+vector": {
+    "recall@1": 0.99,
+    "recall@3": 1.0,
+    "mrr": 0.995
+  },
+  "rrf-jieba+vector": {
+    "recall@1": 0.95,
+    "recall@3": 0.95,
+    "mrr": 0.957
+  },
+  "rrf-char+jieba": {
+    "recall@1": 0.93,
+    "recall@3": 0.93,
+    "mrr": 0.938
+  }
+}
